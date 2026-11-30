@@ -6,13 +6,13 @@ class Solution {
         {
             
             p=(p*26)%z;
-            p%=z;
+            // p%=z;
         }
         for(int i=k;i<n;i++)
         {
             
             p=(p*25)%z;
-            p%=z;
+            // p%=z;
         }
         return (int)p;
         

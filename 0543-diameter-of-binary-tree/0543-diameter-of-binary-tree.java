@@ -14,29 +14,28 @@
  * }
  */
 class Solution {
-    int maxe=0;
+    int res=0;
     public int check(TreeNode root)
     {
-        // if(root.left==null && root.right==null)
-        // {
-        //     return 0;
-        // }
-        int left=0;
-        int right=0;
+        if(root==null)
+        {
+            return 0;
+        }
+        int p1=0;
+        int p2=0;
         if(root.left!=null)
         {
-            left=1+check(root.left);
+            p1=1+check(root.left);
         }
         if(root.right!=null)
         {
-            right=1+check(root.right);
+            p2=1+check(root.right);
         }
-        maxe=Math.max(maxe,left+right);
-        return Math.max(left,right);
+        res=Math.max(res,p1+p2);
+        return Math.max(p1,p2);
     }
     public int diameterOfBinaryTree(TreeNode root) {
-        int p=check(root);
-        return maxe;
-        
+        check(root);
+        return res;
     }
 }

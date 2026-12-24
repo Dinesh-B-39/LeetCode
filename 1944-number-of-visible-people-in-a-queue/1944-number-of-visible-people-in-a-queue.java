@@ -11,8 +11,7 @@ class Solution {
             if (ele>heights[i])
             {
                 res[ind]=1;
-                st.push(heights[i]);
-                ind-=1;
+                
             }
             else
             {
@@ -31,9 +30,10 @@ class Solution {
                     res[ind]=p+1;
                 }
                 
-                st.push(heights[i]);
-                ind-=1;
+                
             }
+            st.push(heights[i]);
+                ind-=1;
 
         }
         return res;

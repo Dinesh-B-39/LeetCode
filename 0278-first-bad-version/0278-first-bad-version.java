@@ -7,7 +7,7 @@ public class Solution extends VersionControl {
         int end=n;
         while(st<=end)
         {
-            int mid=st+(end-st)/2;
+            int mid=(int)(((long)st+end)/2);
             if(isBadVersion(mid))
             {
                 end=mid-1;
